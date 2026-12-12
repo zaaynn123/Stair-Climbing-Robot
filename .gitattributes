@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.SLDPRT binary
+*.SLDASM binary
+*.stl binary
+*.STL binary
+*.3dxml binary
+*.png binary
+*.jpg binary
